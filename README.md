@@ -3,6 +3,9 @@
 随便写写,记录一下
 我只是一个左派学者((づ｡◕‿‿◕｡)づ
 
+<img width="2048" height="1360" alt="cc46cea02e78a60b5339e43210a4e6d7" src="https://github.com/user-attachments/assets/f8c5f0c9-7c16-4389-9079-78e7a1d9c3c6" />
+
+
 
 
 ## 📜 版权与原创保护声明
